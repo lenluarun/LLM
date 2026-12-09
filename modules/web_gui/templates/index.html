@@ -327,6 +327,8 @@
             z-index: 10;
         }
 
+        .mobile-brand-mark { display: none; }
+
         .model-identity-group {
             display: flex;
             align-items: center;
@@ -910,6 +912,7 @@
             body { padding: 0; }
             .workspace { grid-template-columns: 1fr; height: 100vh; border-radius: 0; }
             .sidebar-left { display: none; }
+            .mobile-brand-mark { display: block; flex-shrink: 0; }
         }
     </style>
 </head>
@@ -921,7 +924,7 @@
         <aside class="sidebar-left">
             <div class="brand-header">
                 <div class="brand-title">
-                    <span>⚡</span> LENLU PRO
+                    <img src="{{ url_for('static', filename='brand/lenlu-groups.svg') }}" width="26" height="30" alt="Lenlu Groups" style="object-fit:contain"> LENLU PRO
                 </div>
                 <span class="badge-pro">v3.2 NEON</span>
             </div>
@@ -990,6 +993,7 @@
             <!-- Top Navbar -->
             <header class="top-navbar">
                 <div class="model-identity-group">
+                    <img src="{{ url_for('static', filename='brand/lenlu-groups.svg') }}" width="21" height="24" alt="Lenlu Groups" class="mobile-brand-mark">
                     <div class="model-pill">
                         <div id="statusDot" class="status-dot"></div>
                         <select id="modelSelector" style="border: none; background: transparent; font-weight: 700; outline: none; cursor: pointer;" onchange="switchModel(this.value)">
