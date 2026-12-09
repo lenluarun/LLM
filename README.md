@@ -1,7 +1,5 @@
 # 🚀 LENLU LLM (emu) - Unified AI Chat Interface
 
-<p align="center"><img src="modules/web_gui/static/brand/lenlu-groups.svg" width="92" height="106" alt="Lenlu Groups"></p>
-
 **A powerful, modular Ollama chat application with multiple interfaces and a menu-driven launcher**
 
 ---
@@ -327,3 +325,7 @@ Built with:
 **🌟 Start chatting now with `python launcher.py` 🌟**
 
 *Everything You Need in One Place™*
+
+---
+
+<p><img src="modules/web_gui/static/brand/lenlu-groups.svg" width="25" height="29" alt="" valign="middle"> <a href="https://lenlu-groups-digital-products.lenlu-arun-9783.chatgpt.site/projects/lenlu-llm/">A digital product by Lenlu Groups</a></p>

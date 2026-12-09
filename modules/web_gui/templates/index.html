@@ -327,8 +327,6 @@
             z-index: 10;
         }
 
-        .mobile-brand-mark { display: none; }
-
         .model-identity-group {
             display: flex;
             align-items: center;
@@ -912,7 +910,6 @@
             body { padding: 0; }
             .workspace { grid-template-columns: 1fr; height: 100vh; border-radius: 0; }
             .sidebar-left { display: none; }
-            .mobile-brand-mark { display: block; flex-shrink: 0; }
         }
     </style>
 </head>
@@ -924,7 +921,7 @@
         <aside class="sidebar-left">
             <div class="brand-header">
                 <div class="brand-title">
-                    <img src="{{ url_for('static', filename='brand/lenlu-groups.svg') }}" width="26" height="30" alt="Lenlu Groups" style="object-fit:contain"> LENLU PRO
+                    <span>⚡</span> LENLU PRO
                 </div>
                 <span class="badge-pro">v3.2 NEON</span>
             </div>
@@ -993,7 +990,6 @@
             <!-- Top Navbar -->
             <header class="top-navbar">
                 <div class="model-identity-group">
-                    <img src="{{ url_for('static', filename='brand/lenlu-groups.svg') }}" width="21" height="24" alt="Lenlu Groups" class="mobile-brand-mark">
                     <div class="model-pill">
                         <div id="statusDot" class="status-dot"></div>
                         <select id="modelSelector" style="border: none; background: transparent; font-weight: 700; outline: none; cursor: pointer;" onchange="switchModel(this.value)">
@@ -1052,6 +1048,7 @@
                         </div>
                     </div>
                 </div>
+                <div style="text-align:center;padding-top:7px"><span class="lenlu-groups-endorsement" style="display:inline-flex;align-items:center;gap:7px;border-radius:6px;padding:4px 8px;background:#0b1120;color:#fff;font:500 12px/1.4 system-ui,sans-serif"><img src="{{ url_for('static', filename='brand/lenlu-groups-mono.svg') }}" width="14" height="16" alt="" style="display:block;flex:none;object-fit:contain"><span>A digital product by Lenlu Groups</span></span></div>
             </footer>
         </main>
 
